@@ -1,0 +1,77 @@
+# Predictor de Fútbol v1.0 - Dependencias
+# ========================================
+# Este archivo contiene todas las dependencias necesarias para ejecutar
+# el programa Predictor de Fútbol con sus versiones exactas.
+
+# ===== DEPENDENCIAS PRINCIPALES =====
+
+# Análisis de datos y manipulación
+pandas==2.1.3
+numpy==1.24.3
+
+# Machine Learning
+scikit-learn==1.3.2
+
+# Interfaz gráfica
+PyQt5==5.15.10
+
+# Manejo de archivos Excel
+openpyxl==3.1.2
+
+# Serialización de modelos
+joblib==1.3.2
+
+# ===== DEPENDENCIAS TRANSITIVAS (IMPORTANTES) =====
+
+# PyQt5 dependencias
+PyQt5-sip==12.13.0
+PyQt5-Qt5==5.15.2
+
+# Scikit-learn dependencias
+scipy==1.11.4
+threadpoolctl==3.2.0
+
+# Pandas dependencias
+python-dateutil==2.8.2
+pytz==2023.3
+
+# Otras dependencias comunes
+six==1.16.0
+
+# ===== DEPENDENCIAS OPCIONALES PARA DESARROLLO =====
+
+# Para generar ejecutables con PyInstaller
+# pyinstaller==6.3.0
+
+# Para pruebas y desarrollo
+# pytest==7.4.3
+# pytest-qt==4.2.0
+
+# Para documentación
+# sphinx==7.2.6
+
+# ===== NOTAS DE INSTALACIÓN =====
+
+# Instalación básica:
+#   pip install -r requirements.txt
+
+# Instalación con herramientas de desarrollo:
+#   pip install -r requirements.txt
+#   pip install pyinstaller pytest pytest-qt
+
+# Crear ejecutable (requiere pyinstaller):
+#   pyinstaller --onefile main.py
+
+# ===== COMPATIBILIDAD =====
+
+# Python: >=3.9, <3.13
+# Sistemas operativos: Windows, Linux, macOS
+# Arquitecturas: x86_64, ARM64
+
+# ===== SOLUCIÓN DE PROBLEMAS =====
+
+# Si hay problemas de instalación:
+# 1. Actualizar pip: python -m pip install --upgrade pip
+# 2. Instalar wheel: pip install wheel
+# 3. Usar --no-cache-dir si es necesario
+# 4. En Windows, instalar Microsoft Visual C++ 14.0 o superior
